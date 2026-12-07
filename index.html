@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer Desk | Workshop roster</title><link rel="stylesheet" href="product.css"><script src="app.js" defer></script><link rel="stylesheet" href="motion.css">
+<script src="motion.js" defer></script>
+</head>
+<body class="roster">
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="topbar"><div class="shell"><a class="brand" href="./"><span class="mark">V</span>Volunteer Desk</a><a href="https://feronic77.github.io/project-demos/">All demos</a></div></header>
+<main class="shell workspace" id="content">
+  <div class="page-heading"><div><h1>Workshop roster</h1><p>Plan coverage for a sample campus workshop. Assignments are saved in this browser.</p></div><span class="status-tag">3 shifts</span></div>
+  <section class="surface assign-panel"><h2>Assign a volunteer</h2>
+    <form id="assign">
+      <div><label for="volunteer">Volunteer</label><select id="volunteer"><option>Asha</option><option>Ravi</option><option>Maya</option></select></div>
+      <div><label for="shift">Shift</label><select id="shift"></select></div><button>Assign volunteer</button>
+    </form><p class="feedback" id="status" role="status">Choose a volunteer and shift to get started.</p>
+  </section>
+  <section class="roster-section"><div class="page-heading"><h2>Shift coverage</h2><p id="capacity"></p></div><div id="roster" class="roster-grid"></div></section>
+</main>
+
+</body></html>
